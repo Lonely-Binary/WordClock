@@ -25,7 +25,7 @@ Already comfortable with those? Skip straight to Lesson 1 below.
 
 - **Arduino IDE** with the ESP32 board package, board set to **ESP32S3 Dev Module**
 - **Tools → USB CDC On Boot → Enabled** (or the Serial Monitor stays blank)
-- **[FastLED](https://github.com/FastLED/FastLED) 3.6.0+**
+- **[FastLED](https://github.com/FastLED/FastLED) 3.6.0+** (3.10.10+ with ESP32 core 4.x)
 - Your assembled Word Clock: the 11×10 WS2812 grid on its base
 
 ## Hardware recap

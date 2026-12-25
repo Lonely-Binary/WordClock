@@ -62,8 +62,10 @@ Libraries (Arduino Library Manager names, versions used for releases):
 
 ```bash
 arduino-cli core install esp32:esp32@3.3.10
-arduino-cli lib install FastLED@3.10.3 WiFiManager@2.0.17 PubSubClient@2.8 ArduinoJson@7.4.3
+arduino-cli lib install FastLED@3.10.10 WiFiManager@2.0.17 PubSubClient@2.8 ArduinoJson@7.4.3
 ```
+
+The sketches also compile on ESP32 core 4.0.0, but only with FastLED 3.10.10 or newer: 3.10.3 stops with a missing `soc/lcd_periph.h`.
 
 Compile commands, from the repo root:
 

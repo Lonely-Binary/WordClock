@@ -16,7 +16,7 @@ You don't need any of the below. **[Open the web installer](https://lonely-binar
 
 - **Hardware**: Lonely Binary 11×10 WS2812 letter grid + ESP32-S3 dev board (see the [root README](../README.md) for the full hardware rundown and the two-Type-C-port power/flashing warning — read that before you plug anything in).
 - **Arduino IDE** with the ESP32 board package installed, board set to **`ESP32S3 Dev Module`** (board FQBN `esp32:esp32:esp32s3`).
-- **[FastLED](https://github.com/FastLED/FastLED) 3.6.0 or newer** — older versions lack solid ESP32-S3 RMT (LED driver) support.
+- **[FastLED](https://github.com/FastLED/FastLED) 3.6.0 or newer** — older versions lack solid ESP32-S3 RMT (LED driver) support. With ESP32 core 4.x you need 3.10.10 or newer.
 - **[WiFiManager](https://github.com/tzapu/WiFiManager) 2.0.16 or newer** (by tzapu) — powers the WiFi/timezone setup flow below.
 - Both installed via Arduino IDE → Tools → Manage Libraries → search the name. `ArduinoOTA` and `Preferences` ship with the ESP32 board package — nothing extra to install for those.
 
